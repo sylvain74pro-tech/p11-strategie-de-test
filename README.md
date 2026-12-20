@@ -20,3 +20,7 @@ Préparer la campagne de tests de Tomsen en reliant les exigences aux scénarios
 Analyse des exigences, conception de scénarios de test, priorisation et estimation de la charge de recette.
 
 Les quatre livrables sont issus de l’archive du 1er décembre 2026 et conservés dans leur format d’origine.
+
+## Historique des versions
+
+La version de référence reste celle du 1er décembre 2026. Le dossier [Novembre 2026](Archives/Novembre-2026) conserve les trois documents de la remise précédente. Pour la soutenance, utiliser les quatre fichiers du tableau ci-dessus.
